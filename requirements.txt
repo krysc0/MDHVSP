@@ -1,0 +1,12 @@
+gurobipy
+networkx
+numpy
+pandas
+pillow
+plotly
+pyarrow
+python-dotenv
+kaleido
+requests
+scikit-learn
+rich
