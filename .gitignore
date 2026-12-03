@@ -1,0 +1,10 @@
+# Ignore NJT_Data/gtfs folder because files are too large
+*.env
+
+/.idea
+/.vscode
+/.spyproject
+
+/Code/__pycache__
+/osrm_data
+/NJT_Data
